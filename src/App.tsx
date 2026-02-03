@@ -90,9 +90,7 @@ function App() {
           contracts.
         </p>
         <div className="hero-links">
-          <a className="resume-link" href="/resume.pdf">
-            Resume (PDF)
-          </a>
+          <span className="resume-link resume-link--disabled">Resume (PDF)</span>
           <span className="hero-separator" aria-hidden="true" />
           <a className="text-link" href="mailto:hello@aayushkandel.com">
             hello@aayushkandel.com

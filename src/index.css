@@ -1,6 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');
-@import 'tailwindcss';
-
 :root {
 	color-scheme: dark;
 }
@@ -79,6 +77,11 @@ a {
 	text-underline-offset: 4px;
 	font-size: 0.98rem;
 	font-weight: 600;
+}
+
+.resume-link--disabled {
+	color: #7f7f7f;
+	cursor: not-allowed;
 }
 
 .hero-separator {
