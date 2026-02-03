@@ -111,7 +111,7 @@ function App() {
 
       <section className="section" id="projects">
         <div className="section-head">
-          <h2 className="section-title">Projects (Commissioned)</h2>
+          <h2 className="section-title">Commissioned Projects</h2>
           <p className="section-subtitle">Freelance client work in tooling and internal apps.</p>
         </div>
         <ul className="project-list">
