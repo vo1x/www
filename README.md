@@ -5,7 +5,7 @@ Minimal personal portfolio and project showcase.
 ## Stack
 - React
 - Vite
-- TypeScript
+- JavaScript
 
 ## Local Dev
 ```bash
