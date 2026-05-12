@@ -92,8 +92,8 @@ function App() {
         <div className="hero-links">
           <span className="resume-link resume-link--disabled">Resume (PDF)</span>
           <span className="hero-separator" aria-hidden="true" />
-          <a className="text-link" href="mailto:hello@aayushkandel.com">
-            hello@aayushkandel.com
+          <a className="text-link" href="mailto:aayush@aayushkandel.com">
+            aayush@aayushkandel.com
           </a>
           <a className="text-link" href="https://github.com/vo1x" target="_blank" rel="noreferrer">
             GitHub
